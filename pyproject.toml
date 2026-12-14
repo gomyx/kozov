@@ -1,0 +1,4 @@
+[project]
+name = "kozov"
+version = "0.1.0"
+description = "kozov - nearest name for color values, in Python"
